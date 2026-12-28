@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src 'self' https://accounts.google.com/gsi/style; connect-src 'self' https://www.googleapis.com https://accounts.google.com/gsi/; frame-src 'self' https://accounts.google.com/gsi/; img-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://accounts.google.com/gsi/client https://apis.google.com/js/api.js https://apis.google.com/_/scs/; style-src 'self' https://accounts.google.com/gsi/style; connect-src 'self' https://www.googleapis.com https://accounts.google.com/gsi/; frame-src 'self' https://accounts.google.com/gsi/ https://docs.google.com; img-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -27,7 +27,7 @@
 <h2>Pages to bookmark</h2>
 <p>Each program has a page of its own, which opens it right after the sign-in.</p>
 <nav id="pages"></nav>
-<h2>New program file (home PC)</h2>
+<h2>New program file</h2>
 <p>Puts a program into your Google Drive, or a newer version of it. Only files this page knows are taken.</p>
 <label id="filelabel" class="button">Choose the file…<input id="file" type="file" disabled></label>
 <h2>This device</h2>
@@ -38,6 +38,7 @@
 <footer id="foot"></footer>
 </main>
 <iframe id="stage" title="Program" allow="clipboard-read; clipboard-write" hidden></iframe>
+<div id="pickbar" hidden><button id="pickend">Close without choosing</button><span>If Google shows an error here, close this and take the file from the device.</span></div>
 <script src="program.js"></script>
 <script src="config.js"></script>
 <script src="page.js"></script>

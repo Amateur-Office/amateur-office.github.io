@@ -1,7 +1,7 @@
 // Serves two things: the small page when there is no internet, and the program
 // files that page.js unpacked on this device after checking them.
 'use strict';
-const OWN = ["writer","pdf"]; // Written by build-office-page.mjs: the programs with a page of their own.
+const OWN = ["writer","pdf","present","sheet"]; // Written by build-office-page.mjs: the programs with a page of their own.
 const SHELL = 'office-shell-2', ROOT = new URL('./', self.location.href);
 const FILES = ['./', 'index.html', 'page.css', 'page.js', 'program.js', 'config.js', 'icon.png', ...OWN.flatMap(id => [id + '/', id + '/icon.png'])];
 self.addEventListener('install', e => e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));

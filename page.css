@@ -17,3 +17,11 @@ summary{cursor:pointer;min-height:44px;padding:10px 0;color:#444746}
 #pages a{display:block;min-height:44px;padding:10px 0;color:#0b57d0}
 footer{color:#5f6368;font-size:13px;margin-top:16px;text-align:center}
 #stage{position:fixed;inset:0;width:100%;height:100%;border:0}
+#pickbar button{flex:none}
+#pickbar{position:fixed;top:0;left:0;right:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;gap:4px 16px;padding:8px 16px;font-size:14px;color:#5f6368;background:#fff;box-shadow:0 1px 4px #0003}
+/* Google's window for choosing a file: its own inline styles are not let in, these take their place. */
+.picker-dialog-bg{position:fixed;top:0;left:0;z-index:2147482000;background:#202124}
+.picker-dialog{position:fixed;z-index:2147482001;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 4px 16px #0006}
+.picker-dialog-title,.picker-dialog-buttons{display:none}
+.picker-dialog-content{overflow:hidden}
+.picker-frame{display:block;width:100%;height:100%;border:0}
