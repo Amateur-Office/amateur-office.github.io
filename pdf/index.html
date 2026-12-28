@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" data-program="pdf">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src 'self' https://accounts.google.com/gsi/style; connect-src 'self' https://www.googleapis.com https://accounts.google.com/gsi/; frame-src 'self' https://accounts.google.com/gsi/; img-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Amateur PDF">
+<title>Amateur PDF</title>
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="../page.css">
+</head>
+<body>
+<main id="home">
+<section id="card">
+<h1>Amateur PDF</h1>
+<p id="who" role="status">Not signed in.</p>
+<button id="signin" class="main" disabled>Sign in with Google</button>
+<div id="programs"></div>
+<p id="say" role="status"></p>
+<details id="more">
+<summary>More</summary>
+<h2>Pages to bookmark</h2>
+<p>Each program has a page of its own, which opens it right after the sign-in.</p>
+<nav id="pages"></nav>
+<h2>New program file (home PC)</h2>
+<p>Puts a program into your Google Drive, or a newer version of it. Only files this page knows are taken.</p>
+<label id="filelabel" class="button">Choose the file…<input id="file" type="file" disabled></label>
+<h2>This device</h2>
+<p>Takes the programs' copies off this device. Your documents in Google Drive stay.</p>
+<button id="forget">Remove the programs</button>
+</details>
+</section>
+<footer id="foot"></footer>
+</main>
+<iframe id="stage" title="Program" allow="clipboard-read; clipboard-write" hidden></iframe>
+<script src="../program.js"></script>
+<script src="../config.js"></script>
+<script src="../page.js"></script>
+</body>
+</html>
