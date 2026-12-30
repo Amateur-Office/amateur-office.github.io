@@ -14,8 +14,8 @@ window.OFFICE_PROGRAMS = {
    "id": "pdf",
    "name": "Amateur PDF",
    "sha256": [
-    "6f084ef3911c6c3da672b0d82eea54527a70119d53f93d23c9127c61a46b87f5",
-    "aaf01037513e5fd7f42f7bbf1b503fafb6240769af32f903364f8324219f447e"
+    "8d0b2ca6817d9ac23d98fabe19d441e0117bd0d0a9076decf4e48b257b807bbe",
+    "6f084ef3911c6c3da672b0d82eea54527a70119d53f93d23c9127c61a46b87f5"
    ]
   },
   {
