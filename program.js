@@ -1,6 +1,6 @@
 // Written by tools/make-program.mjs: the only programs this page runs (newest first).
 window.OFFICE_PROGRAMS = {
- "published": "Dec 28, 2026",
+ "published": "Dec 30, 2026",
  "list": [
   {
    "id": "writer",
@@ -14,8 +14,8 @@ window.OFFICE_PROGRAMS = {
    "id": "pdf",
    "name": "Amateur PDF",
    "sha256": [
-    "aaf01037513e5fd7f42f7bbf1b503fafb6240769af32f903364f8324219f447e",
-    "75ed041c9c70aeeb20204ab341466747223ff5712623f84b3bb4d00a2fdddb0b"
+    "6f084ef3911c6c3da672b0d82eea54527a70119d53f93d23c9127c61a46b87f5",
+    "aaf01037513e5fd7f42f7bbf1b503fafb6240769af32f903364f8324219f447e"
    ]
   },
   {
